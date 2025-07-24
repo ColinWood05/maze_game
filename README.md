@@ -1,2 +1,2 @@
 # maze_game
-a C++ terminal based game
+This is a C++ terminal based game. The goal is to make to as far as you can through the maze.
