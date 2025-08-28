@@ -433,7 +433,7 @@ void displayBestiary() {
     cout << "                                 Bestiary                                     " << endl;
     cout << "============================================================================" << endl;
     cout << "Bats:\n\tBats are low health, low damage, and annoyances. \n\tYour best option when faced with one is to quickly kill it." << endl;
-    cout << "Wolfs:\n\tWolfs are fairly dangerous, but nothing you can't handle. \n\tThey are very fast, so you shouldn't try to flee from them." << endl;
+    cout << "Wolves:\n\Wolves are fairly dangerous, but nothing you can't handle. \n\tThey are very fast, so you shouldn't try to flee from them." << endl;
     cout << "Goblins:\n\tGoblins are dangerous and articulate; they rarely miss their attacks. \n\tDeal with them quickly." << endl;
     cout << "Trolls:\n\tTrolls are extremely dangerous. They are slow and clumsy, \n\tbut they do massive damage. You should flee if faced with one." << endl;
     cout << "============================================================================" << endl;
